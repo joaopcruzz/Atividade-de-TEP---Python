@@ -24,6 +24,3 @@ Apresentar a linguagem de programação Python, sua história, características,
 
 ## Repositório da disciplina
 Atividade da disciplina Tópicos Essenciais para Programação.
-
-Em sex., 22 de mai. de 2026 às 16:07, Joao pedro Cruz <joaopedrocruz830@gmail.com> escreveu:
-
